@@ -1,0 +1,53 @@
+<!DOCTYPE RCC>
+<!--
+  Centinela — Recursos de la aplicación.
+  Agrupa la interfaz QML, los logotipos y las imágenes corporativas.
+-->
+<RCC>
+    <qresource prefix="/">
+        <!-- Interfaz QML -->
+        <file alias="qml/principal/VentanaPrincipal.qml">ui/principal/VentanaPrincipal.qml</file>
+        <file alias="qml/principal/SplashScreen.qml">ui/principal/SplashScreen.qml</file>
+        <file alias="qml/principal/BarraSuperior.qml">ui/principal/BarraSuperior.qml</file>
+        <file alias="qml/principal/BarraEstado.qml">ui/principal/BarraEstado.qml</file>
+
+        <!-- Controles propios -->
+        <file alias="qml/QmlControls/BotonEstalingrado.qml">ui/QmlControls/BotonEstalingrado.qml</file>
+        <file alias="qml/QmlControls/PanelEstalingrado.qml">ui/QmlControls/PanelEstalingrado.qml</file>
+        <file alias="qml/QmlControls/EtiquetaValor.qml">ui/QmlControls/EtiquetaValor.qml</file>
+        <file alias="qml/QmlControls/IndicadorEstado.qml">ui/QmlControls/IndicadorEstado.qml</file>
+        <file alias="qml/QmlControls/DialogoEstalingrado.qml">ui/QmlControls/DialogoEstalingrado.qml</file>
+        <file alias="qml/QmlControls/CampoTextoEstalingrado.qml">ui/QmlControls/CampoTextoEstalingrado.qml</file>
+
+        <!-- Vista de vuelo -->
+        <file alias="qml/FlyView/VistaVuelo.qml">ui/FlyView/VistaVuelo.qml</file>
+        <file alias="qml/FlyView/Instrumentos.qml">ui/FlyView/Instrumentos.qml</file>
+        <file alias="qml/FlyView/MapaVuelo.qml">ui/FlyView/MapaVuelo.qml</file>
+        <file alias="qml/FlyView/MapaTeselas.qml">ui/FlyView/MapaTeselas.qml</file>
+        <file alias="qml/FlyView/MapaSinConexion.qml">ui/FlyView/MapaSinConexion.qml</file>
+        <file alias="qml/FlyView/MapScale.qml">ui/FlyView/MapScale.qml</file>
+
+        <!-- Vista de plan de vuelo -->
+        <file alias="qml/PlanView/VistaPlan.qml">ui/PlanView/VistaPlan.qml</file>
+        <file alias="qml/PlanView/ListaMision.qml">ui/PlanView/ListaMision.qml</file>
+        <file alias="qml/PlanView/EditorMision.qml">ui/PlanView/EditorMision.qml</file>
+
+        <!-- Vista de ajustes -->
+        <file alias="qml/Ajustes/VistaAjustes.qml">ui/Ajustes/VistaAjustes.qml</file>
+
+        <!-- Vista de ayuda -->
+        <file alias="qml/Ayuda/VistaAyuda.qml">ui/Ayuda/VistaAyuda.qml</file>
+        <file alias="qml/Ayuda/SeccionAyuda.qml">ui/Ayuda/SeccionAyuda.qml</file>
+    </qresource>
+
+    <qresource prefix="/imagenes">
+        <!-- Identidad corporativa (Estalingrado Corp.) -->
+        <file alias="logo_estalingrado.svg">resources/logo/logo_estalingrado.svg</file>
+        <file alias="logo_estalingrado_completo.svg">resources/logo/logo_estalingrado_completo.svg</file>
+
+        <!-- Identidad del producto (Centinela) -->
+        <file alias="centinela_logo.svg">resources/logo/centinela_logo.svg</file>
+        <file alias="centinela_logo_completo.svg">resources/logo/centinela_logo_completo.svg</file>
+        <file alias="centinela_icono.png">resources/icono/centinela_icono.png</file>
+    </qresource>
+</RCC>

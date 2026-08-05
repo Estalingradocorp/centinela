@@ -1,0 +1,5 @@
+// ============================================================================
+//  Centinela — Recursos de la aplicación Windows (icono del ejecutable).
+// ============================================================================
+
+IDI_ICONO1 ICON "resources/icono/centinela.ico"

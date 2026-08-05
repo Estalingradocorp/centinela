@@ -1,0 +1,33 @@
+# Compilación
+build/
+build-*/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.pdb
+*.user
+
+# Registro de diagnóstico generado en tiempo de ejecución
+centinela.log
+estalingrado.log
+aqtinstall.log
+
+# Entornos virtuales y herramientas
+.venv/
+venv/
+
+# Datos locales generados en tiempo de ejecución
+cache_teselas/
+*.sqlite
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store

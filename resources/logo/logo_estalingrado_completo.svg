@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logotipo completo de Estalingrado Corp. para pantalla de inicio. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300">
+  <defs>
+    <linearGradient id="gradAzul" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00C8FF"/>
+      <stop offset="0.55" stop-color="#0091FF"/>
+      <stop offset="1" stop-color="#1E6FFF"/>
+    </linearGradient>
+    <linearGradient id="gradNucleo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A2A4A"/>
+      <stop offset="1" stop-color="#07141F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emblema -->
+  <g transform="translate(30,15) scale(0.78)">
+    <polygon points="120,14 214,67 214,173 120,226 26,173 26,67"
+             fill="url(#gradNucleo)" stroke="url(#gradAzul)" stroke-width="8" stroke-linejoin="round"/>
+    <polygon points="120,52 183,88 183,152 120,188 57,152 57,88"
+             fill="none" stroke="#1E6FFF" stroke-width="2" opacity="0.5"/>
+    <line x1="120" y1="52" x2="120" y2="188" stroke="#0091FF" stroke-width="1.5" opacity="0.35"/>
+    <line x1="57" y1="120" x2="183" y2="120" stroke="#0091FF" stroke-width="1.5" opacity="0.35"/>
+    <g stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M74 88 L74 152" stroke="#E8F1FA" stroke-width="14"/>
+      <path d="M74 88 L162 88 L146 104 L74 104 Z" fill="url(#gradAzul)"/>
+      <path d="M74 120 L150 120 L138 132 L74 132 Z" fill="#E8F1FA"/>
+      <path d="M74 152 L162 152 L146 136 L74 136 Z" fill="url(#gradAzul)"/>
+    </g>
+    <path d="M120 30 L150 47 L120 64 Z" fill="#00C8FF" opacity="0.9"/>
+  </g>
+
+  <!-- Tipografía -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="250" y="132" fill="#E8F1FA" font-size="44" font-weight="bold" letter-spacing="6">ESTALINGRADO</text>
+    <text x="253" y="164" fill="#00C8FF" font-size="20" font-weight="600" letter-spacing="10">CORP</text>
+    <line x1="250" y1="184" x2="500" y2="184" stroke="#1E6FFF" stroke-width="2"/>
+    <text x="250" y="212" fill="#8DA6BF" font-size="15" letter-spacing="2">TECNOLOGÍA E INNOVACIÓN EN OPERACIÓN AÉREA</text>
+  </g>
+</svg>
