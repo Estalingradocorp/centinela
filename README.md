@@ -101,4 +101,4 @@ términos completos.
 ---
 
 **Estalingrado Corp.** — Tecnología e innovación al servicio de la operación aérea.
-· [estalingradocorp.qzz.io](https://estalingradocorp.qzz.io)
+· [estalingradocorp.qzz.io](https://estalingradocorp.com.ar/)
